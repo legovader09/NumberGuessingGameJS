@@ -1,0 +1,144 @@
+@import "./variables.css";
+
+* {
+  font-family: sans-serif;
+  font-size: 18px;
+  transition: .15s;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--textColor);
+  margin: 0;
+  min-height:100vh;
+  display: grid;
+}
+
+.container {
+  place-self: center;
+  width: 400px;
+}
+
+.form {
+  border-radius: 4px;
+  border: 1px solid black;
+  background-color: var(--form-background);
+  box-shadow: 4px 4px 2px 1px var(--boxShadow);
+  padding: 2rem;
+}
+
+.form-button {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  
+  .overlay-content {
+    background-color: var(--form-background);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 4px 4px 2px 1px var(--boxShadow);
+    text-align: center;
+
+    button {
+      margin-top: 1rem;
+    }
+  }
+}
+
+label {
+  display: block;
+  width: 100%;
+  margin-bottom: .5rem;
+  font-weight: 600;
+  color: var(--label);
+}
+
+button {
+  border-radius: 4px;
+  display: block;
+  padding: .5rem;
+  color: black;
+  display: inline;
+  background-color: var(--button);
+}
+
+button:hover {
+  background-color: var(--buttonHover);
+}
+
+input {
+  box-sizing: border-box;
+  border-radius: 4px;
+  width: 100%;
+  min-height: 24px;
+  padding: .5rem;
+  margin-bottom: .5rem;
+}
+
+input:focus {
+  outline-width: 0;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+.text-inline {
+  display: inline;
+  color: var(--textDisabled);
+}
+
+.credits-wrapper {
+  padding: 0 4px;
+  margin: 0 4px;
+  place-self: end center;
+  width: 100%;
+}
+
+.credits {
+  padding: 0 4px;
+  margin: 0 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+a {
+  color: var(--linkColor);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: var(--linkHover);
+}
+
+p {
+  margin: 0;
+}
+
+.low {
+  color: rgb(6, 165, 218);
+  font-weight: bolder;
+}
+
+.high {
+  color: orange;
+  font-weight: bolder;
+}
+
+.correct {
+  color: rgb(34, 177, 76);
+  font-weight: bolder;
+}

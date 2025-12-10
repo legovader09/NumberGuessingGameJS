@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Hey, just wondering if you got your photos printed?">
+  <meta name="keywords" content="Photos,Printed,Bogos,Binted,Vorp,B,Alien">
+  <meta name="author" content="Dominik Hauerstein">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="./src/css/styles.css" />
+  <link rel="preload" href="./src/css/styles.css" />
+</head>
+<body>
+  <section class="container">
+    <section class="form">
+      <div class="form-input">
+        <label for="text-input">Can you guess the number?</label>
+        <input type="tel" id="text-input" placeholder="Enter number"></input>
+        <section class="form-button">
+          <button id="btn-input" title="Generate text (Enter)">Guess</button>
+          <p class="text-inline">(Press Enter)</p>
+        </section>
+        <p id="guess-text" style="margin-top: 16px;">Guesses remaining: 0</p>
+        <p id="guess-previous" style="margin-top: .5rem; color: grey">Previous Guesses: None</p>
+      </div>
+    </section>
+    <section class="overlay" id="overlay">
+      <div class="overlay-content" id="overlay-content">
+        <p id="overlay-message">Message</p>
+        <button id="overlay-button-confirm" title="Confirm" value="true">OK</button>
+        <button id="overlay-button-deny" title="Deny" value="false">No</button>
+      </div>
+  </section>
+
+  <script src="./src/js/NumberGuessingGame.js"></script>
+  <script>
+    new NumberGuessingGame(5, 100);
+  </script>
+</body>
+</html>

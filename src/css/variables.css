@@ -1,0 +1,12 @@
+:root {
+ --form-background: rgb(254, 249, 255);
+ --button: rgb(248, 255, 248);
+ --buttonHover: rgb(213, 144, 238);
+ --label: rgb(8, 40, 8);
+ --background: rgb(146, 115, 160);
+ --textColor: rgb(66, 60, 65);
+ --boxShadow: rgba(39, 46, 38, 0.4);
+ --linkColor: rgb(232, 205, 225);
+ --linkHover: rgb(231, 220, 228);
+ --textDisabled: rgb(62, 62, 62);
+}
